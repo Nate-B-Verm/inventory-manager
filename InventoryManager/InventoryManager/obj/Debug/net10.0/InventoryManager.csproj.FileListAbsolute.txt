@@ -1,0 +1,15 @@
+E:\Git Repos\inventory-manager\InventoryManager\InventoryManager\bin\Debug\net10.0\InventoryManager.exe
+E:\Git Repos\inventory-manager\InventoryManager\InventoryManager\bin\Debug\net10.0\InventoryManager.deps.json
+E:\Git Repos\inventory-manager\InventoryManager\InventoryManager\bin\Debug\net10.0\InventoryManager.runtimeconfig.json
+E:\Git Repos\inventory-manager\InventoryManager\InventoryManager\bin\Debug\net10.0\InventoryManager.dll
+E:\Git Repos\inventory-manager\InventoryManager\InventoryManager\bin\Debug\net10.0\InventoryManager.pdb
+E:\Git Repos\inventory-manager\InventoryManager\InventoryManager\obj\Debug\net10.0\InventoryManager.GeneratedMSBuildEditorConfig.editorconfig
+E:\Git Repos\inventory-manager\InventoryManager\InventoryManager\obj\Debug\net10.0\InventoryManager.AssemblyInfoInputs.cache
+E:\Git Repos\inventory-manager\InventoryManager\InventoryManager\obj\Debug\net10.0\InventoryManager.AssemblyInfo.cs
+E:\Git Repos\inventory-manager\InventoryManager\InventoryManager\obj\Debug\net10.0\InventoryManager.csproj.CoreCompileInputs.cache
+E:\Git Repos\inventory-manager\InventoryManager\InventoryManager\obj\Debug\net10.0\InventoryManager.sourcelink.json
+E:\Git Repos\inventory-manager\InventoryManager\InventoryManager\obj\Debug\net10.0\InventoryManager.dll
+E:\Git Repos\inventory-manager\InventoryManager\InventoryManager\obj\Debug\net10.0\refint\InventoryManager.dll
+E:\Git Repos\inventory-manager\InventoryManager\InventoryManager\obj\Debug\net10.0\InventoryManager.pdb
+E:\Git Repos\inventory-manager\InventoryManager\InventoryManager\obj\Debug\net10.0\InventoryManager.genruntimeconfig.cache
+E:\Git Repos\inventory-manager\InventoryManager\InventoryManager\obj\Debug\net10.0\ref\InventoryManager.dll
